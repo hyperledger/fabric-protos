@@ -54,6 +54,12 @@
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>
+            <!-- Override transitive dependency from grpc-core:1.68.0 to avoid CVE-2026-102554 -->
+            <dependency>
+                <groupId>com.google.guava</groupId>
+                <artifactId>guava</artifactId>
+                <version>33.7.2-android</version>
+            </dependency>
         </dependencies>
     </dependencyManagement>
 
