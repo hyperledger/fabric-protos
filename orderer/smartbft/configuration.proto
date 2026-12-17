@@ -32,7 +32,11 @@ message Options {
 
     string collect_timeout = 14;
     bool sync_on_start = 15;
-    bool speed_up_view_change = 16;
+    // Deprecated: speed_up_view_change is ignored by SmartBFT. A node always
+    // joins a view change after receiving f+1 view change messages; setting
+    // this field to false no longer makes it wait for a quorum. The field is
+    // kept for compatibility with existing channel configurations.
+    bool speed_up_view_change = 16 [deprecated = true];
     enum Rotation {
         ROTATION_UNSPECIFIED = 0;
         ROTATION_OFF = 1;

@@ -172,4 +172,9 @@ message BlockMetadata {
 message OrdererBlockMetadata {
     LastConfig last_config = 1;
     bytes consenter_metadata = 2;
+    // commit_view is the view in which the consenter signed the block.
+    // It is set by the BFT ordering service in the certificate metadata
+    // that every signature of the block covers. It is absent in blocks
+    // created before commit signatures covered the view.
+    optional uint64 commit_view = 3;
 }
