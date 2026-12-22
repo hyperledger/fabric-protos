@@ -30,7 +30,7 @@ BUF_VERSION := 1.32.2
 BUF_INSTALL_FROM_SOURCE := false
 
 PROTOC_VERSION := 3.19.4
-PROTOC_GEN_GO_VERSION := v1.5.4
+PROTOC_GEN_GO_VERSION := v1.4.3
 
 ### Everything below this line is meant to be static, i.e. only adjust the above variables. ###
 
