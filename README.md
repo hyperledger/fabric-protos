@@ -20,7 +20,9 @@ The following Makefile targets are available:
 
 The Python bindings are currently generated using `grpc_tools.protoc` and a post-processing step for package import normalization. They do not currently use `buf generate` directly.
 
-Note: there is a separate Makefile for the original version of Go protocol buffers APIv1, which you can specifiy using `make -f Makefile.apiv1 ...`
+### Go APIv1 bindings
+
+The Go APIv1 bindings in [fabric-protos-go](https://github.com/hyperledger/fabric-protos-go) are deprecated and no longer supported. `v0.3.8` is the final APIv1-style release. Use [fabric-protos-go-apiv2](https://github.com/hyperledger/fabric-protos-go-apiv2) for all new development and migrations.
 
 See [A new Go API for Protocol Buffers][apiv2] for details of the Go protocol buffers APIv1 and APIv2.
 
