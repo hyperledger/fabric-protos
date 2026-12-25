@@ -2,8 +2,7 @@
 
 The following artifacts are created or updated as a result of pushing changes to the `main` branch, and when tagging a new release:
 
-- Go repositories
-  - [fabric-protos-go](https://github.com/hyperledger/fabric-protos-go)
+- Go repository
   - [fabric-protos-go-apiv2](https://github.com/hyperledger/fabric-protos-go-apiv2)
 - npm module
   - [@hyperledger/fabric-protos](https://www.npmjs.com/package/@hyperledger/fabric-protos)
@@ -14,6 +13,8 @@ The following artifacts are created or updated as a result of pushing changes to
   - PyPI: [hyperledger-fabric-protos](https://pypi.org/project/hyperledger-fabric-protos/) (tagged release only)
 
 **Note:** Python bindings are currently generated with `grpc_tools.protoc` and post-processing for package import normalization, rather than `buf generate` directly.
+
+**Note:** [fabric-protos-go](https://github.com/hyperledger/fabric-protos-go) (Go APIv1) is frozen and is no longer released. `v0.3.8` is the final APIv1-style release. Use [fabric-protos-go-apiv2](https://github.com/hyperledger/fabric-protos-go-apiv2) instead.
 
 ## Before releasing
 

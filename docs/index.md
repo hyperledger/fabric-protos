@@ -18,6 +18,8 @@ The following versions are available:
 
 ### Go
 
+**Go APIv1 deprecated:** `github.com/hyperledger/fabric-protos-go` is no longer supported. `v0.3.8` is the final APIv1-style release; use `github.com/hyperledger/fabric-protos-go-apiv2` instead.
+
 ```
 go get -u github.com/hyperledger/fabric-protos-go-apiv2
 ```
