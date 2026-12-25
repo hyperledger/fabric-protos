@@ -133,3 +133,7 @@ plugins:
     opt:
       - service=grpc-node
       - mode=grpc-js
+  - protoc_builtin: python
+    out: bindings/python/src/fabric_protos
+  - remote: buf.build/grpc/python:v1.68.1
+    out: bindings/python/src/fabric_protos

@@ -39,6 +39,12 @@ jobs:
       with:
         python-version: '3.12'
 
+    - name: Set up Go
+      uses: actions/setup-go@v7
+      with:
+        go-version: stable
+        cache: false
+
     - name: Run make
       run: make pythonbindings
 
