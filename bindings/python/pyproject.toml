@@ -23,8 +23,8 @@ classifiers = [
   "Topic :: Software Development :: Libraries"
 ]
 dependencies = [
-  "protobuf>=5.27.0,<6.0.0",
-  "grpcio>=1.68.0,<2.0.0"
+  "protobuf>=5.28.2,<6.0.0",
+  "grpcio>=1.68.1,<2.0.0"
 ]
 
 [project.urls]
