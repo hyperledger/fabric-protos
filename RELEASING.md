@@ -13,7 +13,7 @@ The following artifacts are created or updated as a result of pushing changes to
 - Python package
   - PyPI: [hyperledger-fabric-protos](https://pypi.org/project/hyperledger-fabric-protos/) (tagged release only)
 
-**Note:** Python bindings are currently generated with `grpc_tools.protoc` and post-processing for package import normalization, rather than `buf generate` directly.
+**Note:** Python bindings are generated with `buf generate` alongside the other language bindings, followed by post-processing for package import normalization.
 
 ## Before releasing
 
