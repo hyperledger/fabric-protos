@@ -12,6 +12,7 @@ dist/
 src/fabric_protos/common/
 src/fabric_protos/discovery/
 src/fabric_protos/gateway/
+src/fabric_protos/google/
 src/fabric_protos/gossip/
 src/fabric_protos/ledger/
 src/fabric_protos/msp/
