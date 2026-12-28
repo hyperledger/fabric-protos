@@ -1,5 +1,7 @@
 # Hyperledger Fabric gRPC and Protocol Buffer Bindings for go
 
+> **Deprecated:** The Go APIv1 bindings are no longer supported. `v0.3.8` is the final APIv1-style release. Use [fabric-protos-go-apiv2](https://github.com/hyperledger/fabric-protos-go-apiv2) instead.
+
 IMPORTANT: you should not attempt to make changes to this repository. 
 It is an assembled representation of the [repository][fabric-protos]. 
 If you want to make changes, you must prepare them for the [repository][fabric-protos]
