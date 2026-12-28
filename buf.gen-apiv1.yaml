@@ -1,7 +1,0 @@
-version: v2
-plugins:
-  - local: protoc-gen-go
-    out: bindings/go-apiv1
-    opt:
-      - paths=source_relative
-      - plugins=grpc
