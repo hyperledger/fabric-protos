@@ -12,7 +12,7 @@ The following artifacts are created or updated as a result of pushing changes to
 - Python package
   - PyPI: [hyperledger-fabric-protos](https://pypi.org/project/hyperledger-fabric-protos/) (tagged release only)
 
-**Note:** Python bindings are currently generated with `grpc_tools.protoc` and post-processing for package import normalization, rather than `buf generate` directly.
+**Note:** Python bindings are generated with `buf generate` alongside the other language bindings, followed by post-processing for package import normalization.
 
 **Note:** [fabric-protos-go](https://github.com/hyperledger/fabric-protos-go) (Go APIv1) is frozen and is no longer released. `v0.3.8` is the final APIv1-style release. Use [fabric-protos-go-apiv2](https://github.com/hyperledger/fabric-protos-go-apiv2) instead.
 
